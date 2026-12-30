@@ -39,8 +39,7 @@ try:
     print("Success report generated")
 
 
-
-    sender_email="shameer8466@gmail.com"
+    sender_email = os.environ.get("GMAIL_USER")
     sender_password = os.environ.get("GMAIL_APP_PASSWORD")
     receiver_email="19l31a04m0@gmail.com"
     if not sender_email or not sender_password:
